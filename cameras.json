@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-10",
-  "city": "San Jos\u00e9, CA",
+  "version": "2026-12-11",
+  "city": "San José, CA",
   "source": "SJDOT Speed Safety Camera Pilot site list; SJDOT Red Light Camera Pilot press release (Oct 1, 2025). Red-light coordinates interpolated from US Census geocoder addresses.",
   "cameras": [
     {
@@ -43,8 +43,8 @@
       "district": 2,
       "direction": "NB/SB",
       "speedLimit": 50,
-      "latitude": 37.24948,
-      "longitude": -121.79216,
+      "latitude": 37.2508,
+      "longitude": -121.79434,
       "type": "speed"
     },
     {
@@ -109,8 +109,8 @@
       "district": 5,
       "direction": "NB/SB",
       "speedLimit": 35,
-      "latitude": 37.36458,
-      "longitude": -121.83766,
+      "latitude": 37.36557,
+      "longitude": -121.83849,
       "type": "speed"
     },
     {
@@ -142,8 +142,8 @@
       "district": 5,
       "direction": "EB/WB",
       "speedLimit": 35,
-      "latitude": 37.3426,
-      "longitude": -121.83913,
+      "latitude": 37.34391,
+      "longitude": -121.83718,
       "type": "speed"
     },
     {
@@ -197,8 +197,8 @@
       "district": 7,
       "direction": "NB/SB",
       "speedLimit": 35,
-      "latitude": 37.30842,
-      "longitude": -121.82999,
+      "latitude": 37.30971,
+      "longitude": -121.83126,
       "type": "speed"
     },
     {
@@ -340,8 +340,8 @@
       "district": 10,
       "direction": "EB/WB",
       "speedLimit": 35,
-      "latitude": 37.22303,
-      "longitude": -121.8562,
+      "latitude": 37.22282,
+      "longitude": -121.85536,
       "type": "speed"
     },
     {
@@ -396,8 +396,8 @@
       "district": 3,
       "direction": "WB",
       "speedLimit": null,
-      "latitude": 37.3224,
-      "longitude": -121.8724
+      "latitude": 37.32074,
+      "longitude": -121.87624
     },
     {
       "id": "rl-04",
@@ -407,8 +407,8 @@
       "district": 9,
       "direction": "NB",
       "speedLimit": null,
-      "latitude": 37.2618,
-      "longitude": -121.945
+      "latitude": 37.26616,
+      "longitude": -121.94103
     }
   ]
 }
