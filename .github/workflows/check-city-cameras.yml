@@ -1,8 +1,8 @@
-# Weekly check of the City of San José camera pages.
+# Weekly check against the City of San José's official camera list (its public GIS map data).
 # It NEVER changes the live camera list by itself:
-#  - If pins on the city's map were added, moved or removed, it opens a pull request
-#    with the proposed cameras.json. Nothing goes live until you click "Merge".
-#  - If only page text changed (or the site couldn't be reached), it opens an issue instead.
+#  - If the city's list has a camera added, removed or in a different spot, it opens a pull
+#    request with the proposed cameras.json. Nothing goes live until you click "Merge".
+#  - If the city's data couldn't be read two weeks in a row, it opens an issue instead.
 # GitHub emails both to the account's address (sjspeedcamalerts@gmail.com).
 # One-time setting: Settings > Actions > General > Workflow permissions >
 #   tick "Allow GitHub Actions to create and approve pull requests".
@@ -33,7 +33,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Check city pages
+      - name: Check the city's camera list
         id: check
         run: python .github/scripts/check_city_pages.py
 
