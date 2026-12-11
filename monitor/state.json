@@ -1,8 +1,5 @@
 {
-  "failures": {
-    "speed-camera-page": 1,
-    "red-light-camera-page": 1
-  },
-  "pages": {},
-  "last_run": "2026-12-11 18:13 UTC"
+  "failures": 0,
+  "last_run": "2026-12-11 18:18 UTC",
+  "last_proposal": "35189849bf820146bdd3ffd0e4abe854ccda012909333d086d7bcffe91e38325"
 }

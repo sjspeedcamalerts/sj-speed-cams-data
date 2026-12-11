@@ -1,0 +1,335 @@
+[
+ {
+  "cityId": "DOT-SSCA-0000000001",
+  "type": "redLight",
+  "location": "Leigh Ave & Parkmoor Ave",
+  "direction": "SB",
+  "district": 6,
+  "latitude": 37.31729,
+  "longitude": -121.92381
+ },
+ {
+  "cityId": "DOT-SSCA-0000000002",
+  "type": "redLight",
+  "location": "Branham Lane & Monterey Rd",
+  "direction": "SB",
+  "district": 2,
+  "latitude": 37.26747,
+  "longitude": -121.82197
+ },
+ {
+  "cityId": "DOT-SSCA-0000000003",
+  "type": "redLight",
+  "location": "Keyes St & Third St",
+  "direction": "WB",
+  "district": 3,
+  "latitude": 37.32074,
+  "longitude": -121.87624
+ },
+ {
+  "cityId": "DOT-SSCA-0000000004",
+  "type": "redLight",
+  "location": "Bascom Ave and Camden Ave",
+  "direction": "NB",
+  "district": 9,
+  "latitude": 37.26616,
+  "longitude": -121.94103
+ },
+ {
+  "cityId": "DOT-SSCA-0000000005",
+  "type": "speed",
+  "location": "Alum Rock Ave near Kentucky Pl",
+  "direction": "EB/WB",
+  "district": 5,
+  "latitude": 37.35392,
+  "longitude": -121.85324
+ },
+ {
+  "cityId": "DOT-SSCA-0000000006",
+  "type": "speed",
+  "location": "E Santa Clara St at Roosevelt Park",
+  "direction": "EB/WB",
+  "district": 3,
+  "latitude": 37.34366,
+  "longitude": -121.8748
+ },
+ {
+  "cityId": "DOT-SSCA-0000000007",
+  "type": "speed",
+  "location": "Blossom Hill Rd near Park Ln",
+  "direction": "EB/WB",
+  "district": 2,
+  "latitude": 37.25149,
+  "longitude": -121.81201
+ },
+ {
+  "cityId": "DOT-SSCA-0000000008",
+  "type": "speed",
+  "location": "Blossom Hill Rd near Shadowcrest Way",
+  "direction": "EB/WB",
+  "district": 10,
+  "latitude": 37.25061,
+  "longitude": -121.8428
+ },
+ {
+  "cityId": "DOT-SSCA-0000000009",
+  "type": "speed",
+  "location": "Branham Ln near Sutcliff Ave",
+  "direction": "EB/WB",
+  "district": 9,
+  "latitude": 37.25739,
+  "longitude": -121.89437
+ },
+ {
+  "cityId": "DOT-SSCA-0000000010",
+  "type": "speed",
+  "location": "Camden Ave near Nelson Way",
+  "direction": "NB/SB",
+  "district": 9,
+  "latitude": 37.25776,
+  "longitude": -121.91634
+ },
+ {
+  "cityId": "DOT-SSCA-0000000011",
+  "type": "speed",
+  "location": "N Capitol Ave near Via Cinco de Mayo",
+  "direction": "NB/SB",
+  "district": 4,
+  "latitude": 37.40142,
+  "longitude": -121.87918
+ },
+ {
+  "cityId": "DOT-SSCA-0000000012",
+  "type": "speed",
+  "location": "N Capitol Ave near Madden Ave",
+  "direction": "NB/SB",
+  "district": 5,
+  "latitude": 37.36557,
+  "longitude": -121.83849
+ },
+ {
+  "cityId": "DOT-SSCA-0000000013",
+  "type": "speed",
+  "location": "N 1st St near Innovation Dr",
+  "direction": "NB/SB",
+  "district": 4,
+  "latitude": 37.39989,
+  "longitude": -121.93797
+ },
+ {
+  "cityId": "DOT-SSCA-0000000014",
+  "type": "speed",
+  "location": "Curtner Ave near Celestine Ave",
+  "direction": "EB/WB",
+  "district": 6,
+  "latitude": 37.29061,
+  "longitude": -121.88556
+ },
+ {
+  "cityId": "DOT-SSCA-0000000015",
+  "type": "speed",
+  "location": "Curtner Ave near Communications Hill Blvd",
+  "direction": "EB/WB",
+  "district": 7,
+  "latitude": 37.29938,
+  "longitude": -121.86755
+ },
+ {
+  "cityId": "DOT-SSCA-0000000016",
+  "type": "speed",
+  "location": "Tully Rd near La Ragione Ave",
+  "direction": "EB/WB",
+  "district": 7,
+  "latitude": 37.31015,
+  "longitude": -121.84428
+ },
+ {
+  "cityId": "DOT-SSCA-0000000017",
+  "type": "speed",
+  "location": "Tully Rd near Eastridge",
+  "direction": "EB/WB",
+  "district": 8,
+  "latitude": 37.32726,
+  "longitude": -121.81865
+ },
+ {
+  "cityId": "DOT-SSCA-0000000018",
+  "type": "speed",
+  "location": "Tully Rd near Coconut Dr",
+  "direction": "EB/WB",
+  "district": 8,
+  "latitude": 37.33634,
+  "longitude": -121.79659
+ },
+ {
+  "cityId": "DOT-SSCA-0000000019",
+  "type": "speed",
+  "location": "Hillsdale Ave near San Clemente Ave",
+  "direction": "EB/WB",
+  "district": 9,
+  "latitude": 37.26918,
+  "longitude": -121.90015
+ },
+ {
+  "cityId": "DOT-SSCA-0000000020",
+  "type": "speed",
+  "location": "S Jackson Ave near Kammerer Ave",
+  "direction": "NB/SB",
+  "district": 5,
+  "latitude": 37.35397,
+  "longitude": -121.8392
+ },
+ {
+  "cityId": "DOT-SSCA-0000000021",
+  "type": "speed",
+  "location": "McKee Rd near Giovanni Ct",
+  "direction": "EB/WB",
+  "district": 5,
+  "latitude": 37.37216,
+  "longitude": -121.83995
+ },
+ {
+  "cityId": "DOT-SSCA-0000000022",
+  "type": "speed",
+  "location": "McKee Rd near Ann Darling Dr",
+  "direction": "EB/WB",
+  "district": 3,
+  "latitude": 37.35706,
+  "longitude": -121.86224
+ },
+ {
+  "cityId": "DOT-SSCA-0000000023",
+  "type": "speed",
+  "location": "McLaughlin Ave near Cheswick Dr",
+  "direction": "NB/SB",
+  "district": 7,
+  "latitude": 37.30971,
+  "longitude": -121.83126
+ },
+ {
+  "cityId": "DOT-SSCA-0000000024",
+  "type": "speed",
+  "location": "Camden Ave near Redmond Ave",
+  "direction": "EB/WB",
+  "district": 10,
+  "latitude": 37.22282,
+  "longitude": -121.85536
+ },
+ {
+  "cityId": "DOT-SSCA-0000000025",
+  "type": "speed",
+  "location": "Monterey Rd near Stauffer Blvd",
+  "direction": "NB/SB",
+  "district": 7,
+  "latitude": 37.30655,
+  "longitude": -121.86411
+ },
+ {
+  "cityId": "DOT-SSCA-0000000026",
+  "type": "speed",
+  "location": "Monterey Rd near Southside Dr",
+  "direction": "NB/SB",
+  "district": 7,
+  "latitude": 37.28547,
+  "longitude": -121.84297
+ },
+ {
+  "cityId": "DOT-SSCA-0000000027",
+  "type": "speed",
+  "location": "Monterey Rd near Grandwell Way",
+  "direction": "NB/SB",
+  "district": 2,
+  "latitude": 37.2508,
+  "longitude": -121.79434
+ },
+ {
+  "cityId": "DOT-SSCA-0000000028",
+  "type": "speed",
+  "location": "Quimby Rd near Smithers Dr",
+  "direction": "EB/WB",
+  "district": 8,
+  "latitude": 37.32504,
+  "longitude": -121.80339
+ },
+ {
+  "cityId": "DOT-SSCA-0000000029",
+  "type": "speed",
+  "location": "Santa Teresa Blvd near Ashburton Dr",
+  "direction": "EB/WB",
+  "district": 10,
+  "latitude": 37.23692,
+  "longitude": -121.81379
+ },
+ {
+  "cityId": "DOT-SSCA-0000000030",
+  "type": "speed",
+  "location": "Santa Teresa Blvd near Cheltenham Pl",
+  "direction": "NB/SB",
+  "district": 10,
+  "latitude": 37.22236,
+  "longitude": -121.76347
+ },
+ {
+  "cityId": "DOT-SSCA-0000000031",
+  "type": "speed",
+  "location": "Saratoga Ave near Los Felice Dr",
+  "direction": "NB/SB",
+  "district": 1,
+  "latitude": 37.29671,
+  "longitude": -121.98631
+ },
+ {
+  "cityId": "DOT-SSCA-0000000032",
+  "type": "speed",
+  "location": "Saratoga Ave near Borina Dr",
+  "direction": "NB/SB",
+  "district": 1,
+  "latitude": 37.30967,
+  "longitude": -121.97742
+ },
+ {
+  "cityId": "DOT-SSCA-0000000033",
+  "type": "speed",
+  "location": "Story Rd near McCreery Ave",
+  "direction": "EB/WB",
+  "district": 5,
+  "latitude": 37.34391,
+  "longitude": -121.83718
+ },
+ {
+  "cityId": "DOT-SSCA-0000000034",
+  "type": "speed",
+  "location": "Story Rd near Coyote Creek",
+  "direction": "EB/WB",
+  "district": 7,
+  "latitude": 37.32672,
+  "longitude": -121.86324
+ },
+ {
+  "cityId": "DOT-SSCA-0000000035",
+  "type": "speed",
+  "location": "White Rd near Sienna Dr",
+  "direction": "NB/SB",
+  "district": 5,
+  "latitude": 37.35193,
+  "longitude": -121.81532
+ },
+ {
+  "cityId": "DOT-SSCA-0000000036",
+  "type": "speed",
+  "location": "White Rd near Cunningham Park",
+  "direction": "NB/SB",
+  "district": 8,
+  "latitude": 37.34191,
+  "longitude": -121.80627
+ },
+ {
+  "cityId": "DOT-SSCA-0000000037",
+  "type": "speed",
+  "location": "White Rd near Westgrove Ln",
+  "direction": "NB/SB",
+  "district": 8,
+  "latitude": 37.31805,
+  "longitude": -121.79408
+ }
+]
