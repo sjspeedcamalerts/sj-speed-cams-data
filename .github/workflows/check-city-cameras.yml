@@ -1,0 +1,110 @@
+# Weekly check of the City of San José camera pages.
+# It NEVER changes the live camera list by itself:
+#  - If pins on the city's map were added, moved or removed, it opens a pull request
+#    with the proposed cameras.json. Nothing goes live until you click "Merge".
+#  - If only page text changed (or the site couldn't be reached), it opens an issue instead.
+# GitHub emails both to the account's address (sjspeedcamalerts@gmail.com).
+# One-time setting: Settings > Actions > General > Workflow permissions >
+#   tick "Allow GitHub Actions to create and approve pull requests".
+name: Weekly city camera check
+
+on:
+  schedule:
+    - cron: "17 15 * * 1"   # Mondays 15:17 UTC (7:17 AM Pacific)
+  workflow_dispatch: {}      # "Run workflow" button for a manual check
+
+permissions:
+  contents: write        # save the weekly snapshot in monitor/; push the proposal branch
+  issues: write          # report text-only changes
+  pull-requests: write   # open the proposed update for you to merge
+
+concurrency:
+  group: city-camera-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check city pages
+        id: check
+        run: python .github/scripts/check_city_pages.py
+
+      - name: Save snapshot on main (never touches cameras.json)
+        run: |
+          git config user.name "city-camera-check"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add monitor/
+          git diff --cached --quiet -- cameras.json || { echo "Refusing to commit cameras.json to main"; exit 1; }
+          git commit -m "Weekly city camera check $(date -u +%F)" || echo "Nothing to commit"
+          git push
+
+      - name: Open proposed update for you to merge
+        if: steps.check.outputs.proposal == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          BRANCH="camera-update-$(date -u +%Y%m%d)"
+          git switch -c "$BRANCH"
+          cp "$RUNNER_TEMP/proposed-cameras.json" cameras.json
+          git add cameras.json
+          git commit -m "Proposed camera list update $(date -u +%F)"
+          git push --force -u origin "$BRANCH"
+          # Put a one-tap link to the update at the very top of the email.
+          # The number is predicted so the link is in the first email; it's corrected if GitHub picks another.
+          REPO_URL="https://github.com/${GITHUB_REPOSITORY}"
+          LAST=$(gh api "repos/${GITHUB_REPOSITORY}/issues?state=all&per_page=1&sort=created&direction=desc" --jq '.[0].number // 0')
+          LINK="${REPO_URL}/pull/$((LAST + 1))"
+          {
+            echo "## 👉 [Tap here to review and merge this update](${LINK})"
+            echo
+            echo "Opens in the GitHub app on your iPhone. Scroll to the bottom, tap **Merge pull request**, then **Confirm merge**. Don't want it? Tap **Close pull request** instead."
+            echo
+            echo "_Link not working? [See all pending updates](${REPO_URL}/pulls)_"
+            echo
+            echo "---"
+            echo
+            cat monitor/report.md
+          } > "$RUNNER_TEMP/body.md"
+          PR_URL=$(gh pr create --base main --head "$BRANCH" \
+            --title "${{ steps.check.outputs.title }}" \
+            --body-file "$RUNNER_TEMP/body.md" \
+            --assignee "${{ github.repository_owner }}")
+          echo "Opened $PR_URL"
+          if [ "$PR_URL" != "$LINK" ]; then
+            sed -i "s#${LINK}#${PR_URL}#g" "$RUNNER_TEMP/body.md"
+            gh pr edit "$PR_URL" --body-file "$RUNNER_TEMP/body.md"
+          fi
+
+      - name: Report changes that need a person to read them
+        if: steps.check.outputs.notify == 'true' && steps.check.outputs.proposal != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          REPO_URL="https://github.com/${GITHUB_REPOSITORY}"
+          LAST=$(gh api "repos/${GITHUB_REPOSITORY}/issues?state=all&per_page=1&sort=created&direction=desc" --jq '.[0].number // 0')
+          LINK="${REPO_URL}/issues/$((LAST + 1))"
+          {
+            echo "## 👉 [Tap here to open this report on GitHub](${LINK})"
+            echo
+            echo "No camera list change is ready to merge for this one. Paste this email into Claude and say \"update the camera list\" if it needs action, then close the report."
+            echo
+            echo "---"
+            echo
+            cat monitor/report.md
+          } > "$RUNNER_TEMP/body.md"
+          ISSUE_URL=$(gh issue create \
+            --title "${{ steps.check.outputs.title }}" \
+            --body-file "$RUNNER_TEMP/body.md" \
+            --assignee "${{ github.repository_owner }}")
+          if [ "$ISSUE_URL" != "$LINK" ]; then
+            sed -i "s#${LINK}#${ISSUE_URL}#g" "$RUNNER_TEMP/body.md"
+            gh issue edit "$ISSUE_URL" --body-file "$RUNNER_TEMP/body.md"
+          fi
