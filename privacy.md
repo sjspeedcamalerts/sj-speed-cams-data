@@ -18,4 +18,4 @@ SJ Speed Cam Alerts ("the app") is designed to work without collecting personal 
 
 **Contact.** Questions: sjspeedcamalerts@gmail.com
 
-SJ Speed Cam Alerts is not affiliated with the City of San José.
+SJ Speed Cam Alerts is not affiliated with the City of San Jose.
