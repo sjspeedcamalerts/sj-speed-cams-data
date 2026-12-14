@@ -1,4 +1,4 @@
-"""Weekly check of the City of San José's official camera list. Standard library only.
+"""Weekly check of the City of San Jose's official camera list. Standard library only.
 
 Reads the city's public GIS layer "Speed Safety Cameras" (the data behind the city's
 camera map), saves a snapshot in monitor/, and compares it with cameras.json.
@@ -72,7 +72,7 @@ def validation_problem(feed):
         return "two cameras share an id"
     for c in cams:
         if not (37.10 <= c["latitude"] <= 37.50 and -122.10 <= c["longitude"] <= -121.60):
-            return f"{c['id']} is outside the San José area"
+            return f"{c['id']} is outside the San Jose area"
     return None
 
 
