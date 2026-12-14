@@ -1,4 +1,4 @@
-# Weekly check against the City of San José's official camera list (its public GIS map data).
+# Weekly check against the City of San Jose's official camera list (its public GIS map data).
 # It NEVER changes the live camera list by itself:
 #  - If the city's list has a camera added, removed or in a different spot, it opens a pull
 #    request with the proposed cameras.json. Nothing goes live until you click "Merge".
