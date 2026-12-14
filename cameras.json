@@ -1,6 +1,6 @@
 {
   "version": "2026-12-11",
-  "city": "San José, CA",
+  "city": "San Jose, CA",
   "source": "SJDOT Speed Safety Camera Pilot site list; SJDOT Red Light Camera Pilot press release (Oct 1, 2025). Red-light coordinates interpolated from US Census geocoder addresses.",
   "cameras": [
     {
