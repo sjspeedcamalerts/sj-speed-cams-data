@@ -1,7 +1,7 @@
 {
-  "version": "2026-12-11",
+  "version": "2026-12-21",
   "city": "San Jose, CA",
-  "source": "SJDOT Speed Safety Camera Pilot site list; SJDOT Red Light Camera Pilot press release (Oct 1, 2025). Red-light coordinates interpolated from US Census geocoder addresses.",
+  "source": "City of San Jose camera map data (geo.sanjoseca.gov, Speed Safety Cameras layer), checked Dec 21, 2026.",
   "cameras": [
     {
       "id": "sj-01",
@@ -21,8 +21,8 @@
       "district": 1,
       "direction": "NB/SB",
       "speedLimit": 35,
-      "latitude": 37.30973,
-      "longitude": -121.97743,
+      "latitude": 37.30967,
+      "longitude": -121.97742,
       "type": "speed"
     },
     {
@@ -120,8 +120,8 @@
       "district": 5,
       "direction": "NB/SB",
       "speedLimit": 30,
-      "latitude": 37.35401,
-      "longitude": -121.83925,
+      "latitude": 37.35397,
+      "longitude": -121.8392,
       "type": "speed"
     },
     {
@@ -186,8 +186,8 @@
       "district": 7,
       "direction": "EB/WB",
       "speedLimit": 35,
-      "latitude": 37.31024,
-      "longitude": -121.8442,
+      "latitude": 37.31015,
+      "longitude": -121.84428,
       "type": "speed"
     },
     {
@@ -241,8 +241,8 @@
       "district": 8,
       "direction": "EB/WB",
       "speedLimit": 35,
-      "latitude": 37.32732,
-      "longitude": -121.81859,
+      "latitude": 37.32726,
+      "longitude": -121.81865,
       "type": "speed"
     },
     {
@@ -274,8 +274,8 @@
       "district": 8,
       "direction": "NB/SB",
       "speedLimit": 35,
-      "latitude": 37.34224,
-      "longitude": -121.80657,
+      "latitude": 37.34191,
+      "longitude": -121.80627,
       "type": "speed"
     },
     {
@@ -296,8 +296,8 @@
       "district": 9,
       "direction": "EB/WB",
       "speedLimit": 35,
-      "latitude": 37.25749,
-      "longitude": -121.8942,
+      "latitude": 37.25739,
+      "longitude": -121.89437,
       "type": "speed"
     },
     {
@@ -362,8 +362,8 @@
       "district": 10,
       "direction": "NB/SB",
       "speedLimit": 45,
-      "latitude": 37.22257,
-      "longitude": -121.76373,
+      "latitude": 37.22236,
+      "longitude": -121.76347,
       "type": "speed"
     },
     {
@@ -374,8 +374,8 @@
       "district": 6,
       "direction": "SB",
       "speedLimit": null,
-      "latitude": 37.3171,
-      "longitude": -121.9236
+      "latitude": 37.31729,
+      "longitude": -121.92381
     },
     {
       "id": "rl-02",
@@ -385,8 +385,8 @@
       "district": 2,
       "direction": "SB",
       "speedLimit": null,
-      "latitude": 37.2676,
-      "longitude": -121.8222
+      "latitude": 37.26747,
+      "longitude": -121.82197
     },
     {
       "id": "rl-03",
