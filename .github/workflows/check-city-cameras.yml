@@ -2,8 +2,9 @@
 # It NEVER changes the live camera list by itself:
 #  - If the city's list has a camera added, removed or in a different spot, it opens a pull
 #    request with the proposed cameras.json. Nothing goes live until you click "Merge".
-#  - If the city's data couldn't be read two weeks in a row, it opens an issue instead.
-# GitHub emails both to the account's address (sjspeedcamalerts@gmail.com).
+#  - If the city's data couldn't be read (a timeout, for example), the run shows as failed.
+#    If that happens two weeks in a row, it also opens an issue.
+# GitHub emails the pull request and the issue to the account's address (sjspeedcamalerts@gmail.com).
 # One-time setting: Settings > Actions > General > Workflow permissions >
 #   tick "Allow GitHub Actions to create and approve pull requests".
 name: Weekly city camera check
@@ -108,3 +109,10 @@ jobs:
             sed -i "s#${LINK}#${ISSUE_URL}#g" "$RUNNER_TEMP/body.md"
             gh issue edit "$ISSUE_URL" --body-file "$RUNNER_TEMP/body.md"
           fi
+
+      # Last on purpose: the failure count is already saved and any issue already opened.
+      - name: Fail the run if the city's list couldn't be read
+        if: steps.check.outputs.read_failed == 'true'
+        run: |
+          echo "::error title=City camera list not checked::Couldn't read the city's camera list, so nothing was compared this time. The app keeps using the current list. The reason is in the 'Check the city's camera list' step. To try again, use Actions > Weekly city camera check > Run workflow (not Re-run jobs)."
+          exit 1

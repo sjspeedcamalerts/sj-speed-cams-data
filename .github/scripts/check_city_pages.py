@@ -168,6 +168,9 @@ def main():
         n = state["failures"]
         STATE.write_text(json.dumps(state, indent=2) + "\n")
         print(f"FAILED reading the city's camera data: {e} (failure #{n})")
+        # The workflow's last step turns the run red. Don't exit with an error here: the count in
+        # state.json has to be committed first, or "two weeks in a row" would never be reached.
+        set_output("read_failed", "true")
         if n == FAIL_ALERT_AFTER or (n > FAIL_ALERT_AFTER and n % 4 == 0):  # then remind monthly
             REPORT.write_text("\n".join([
                 f"Weekly check run {now}.", "",
